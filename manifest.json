@@ -1,0 +1,23 @@
+  "manifest_version": 3,
+  "name": "GemiNote",
+  "version": "1.0",
+  "description": "Highlight text on any page to search for meaning or get more context via Google's Gemini 2.0 Flash.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "GemiNote Settings"
+  }
+}
