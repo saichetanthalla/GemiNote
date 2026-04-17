@@ -1,5 +1,7 @@
 # GemiNote ✨ 
 
+Youtube Demo: https://youtu.be/w84-sdvIQfY
+
 GemiNote is a frictionless Chrome extension that acts as your personal reading assistant. 
 
 Instead of copying text, opening a new tab, loading ChatGPT, and reading a wall of text to understand a complex sentence—you simply highlight it. Spark instantly connects to Google's **Gemini 2.5 Flash** AI to give you a punchy, 20-35 word explanation right on the page, keeping you in your reading flow.
@@ -20,8 +22,8 @@ Instead of copying text, opening a new tab, loading ChatGPT, and reading a wall 
 
 ### 1. Set Up Your API Key
 1. Get a free API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
-2. Open the `env.js` file in this directory.
-3. Paste your API key into the quotes:
+2. Create a new file in this directory called `env.js`. (This file is ignored by Git to keep your key secure).
+3. Paste this exact code into your new `env.js` file, putting your API key inside the quotes:
    ```javascript
    export const GEMINI_API_KEY = "PASTE_YOUR_API_KEY_HERE";
    ```
